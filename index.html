@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+	<title></title>
+	<meta name="generator" content="LibreOffice 25.2.3.2 (Linux)"/>
+	<meta name="created" content="00:00:00"/>
+	<meta name="changed" content="00:00:00"/>
+	<style type="text/css">
+		@page { size: 8.27in 11.69in; margin: 0.79in }
+		p { margin-bottom: 0.1in; line-height: 115%; background: transparent }
+		pre { font-size: 10pt; font-family: "Liberation Mono", monospace; background: transparent }
+	</style>
+</head>
+<body lang="en-US" link="#000080" vlink="#800000" dir="ltr"><pre>&lt;!DOCTYPE html&gt;
+&lt;html lang=&quot;en&quot;&gt;
+&lt;head&gt;
+    &lt;meta charset=&quot;UTF-8&quot;&gt;
+    &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1.0&quot;&gt;
+    &lt;title&gt;Happy Birthday! ??&lt;/title&gt;
+    &lt;style&gt;
+        /* CSS STYLES */
+        :root {
+            --primary: #ff8fa3;
+            --secondary: #fff0f3;
+            --text: #590d22;
+            --glass: rgba(255, 255, 255, 0.8);
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--secondary);
+            color: var(--text);
+            overflow-x: hidden;
+        }
+
+        /* Floating Hearts Animation */
+        .heart {
+            position: absolute;
+            color: var(--primary);
+            opacity: 0.6;
+            animation: float 6s linear infinite;
+            z-index: -1;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(100vh) scale(0); opacity: 0; }
+            50% { opacity: 0.8; }
+            100% { transform: translateY(-10vh) scale(1.5); opacity: 0; }
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* Hero Section */
+        header {
+            height: 90vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+            background: linear-gradient(to right, #ff758c, #ff7eb3);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .typing-effect {
+            font-size: 1.5rem;
+            border-right: 2px solid var(--primary);
+            white-space: nowrap;
+            overflow: hidden;
+            animation: typing 3.5s steps(40, end), blink-caret .75s step-end infinite;
+        }
+
+        /* Gallery */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 50px 0;
+        }
+
+        .photo-card {
+            background: white;
+            padding: 10px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .photo-card:hover {
+            transform: scale(1.05) rotate(2deg);
+        }
+
+        .placeholder-img {
+            width: 100%;
+            height: 200px;
+            background-color: #ffccd5;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+        }
+
+        /* Letter Section */
+        .letter {
+            background: var(--glass);
+            padding: 40px;
+            border-radius: 20px;
+            margin: 50px 0;
+            line-height: 1.8;
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.1);
+            backdrop-filter: blur(4px);
+        }
+
+        /* Surprise Button */
+        button {
+            padding: 15px 40px;
+            font-size: 1.2rem;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: transform 0.2s;
+            box-shadow: 0 5px 15px rgba(255, 143, 163, 0.4);
+        }
+
+        button:hover {
+            transform: translateY(-3px);
+        }
+
+        #hidden-message {
+            display: none;
+            margin-top: 20px;
+            font-weight: bold;
+            color: #d63384;
+            animation: fadeIn 1s;
+        }
+
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+        @keyframes typing { from { width: 0 } to { width: 100% } }
+        @keyframes blink-caret { from, to { border-color: transparent } 50% { border-color: var(--primary); } }
+
+    &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+
+    &lt;!-- BACKGROUND ANIMATION --&gt;
+    &lt;div id=&quot;hearts-container&quot;&gt;&lt;/div&gt;
+
+    &lt;div class=&quot;container&quot;&gt;
+        &lt;header&gt;
+            &lt;h1&gt;Happy Birthday, [Name]!&lt;/h1&gt;
+            &lt;p class=&quot;typing-effect&quot;&gt;To the most amazing person in the world...&lt;/p&gt;
+        &lt;/header&gt;
+
+        &lt;section class=&quot;gallery&quot;&gt;
+            &lt;!-- Replace 'Photo 1' text with actual &lt;img&gt; tags later --&gt;
+            &lt;div class=&quot;photo-card&quot;&gt;&lt;div class=&quot;placeholder-img&quot;&gt;Photo 1&lt;/div&gt;&lt;/div&gt;
+            &lt;div class=&quot;photo-card&quot;&gt;&lt;div class=&quot;placeholder-img&quot;&gt;Photo 2&lt;/div&gt;&lt;/div&gt;
+            &lt;div class=&quot;photo-card&quot;&gt;&lt;div class=&quot;placeholder-img&quot;&gt;Photo 3&lt;/div&gt;&lt;/div&gt;
+        &lt;/section&gt;
+
+        &lt;section class=&quot;letter&quot;&gt;
+            &lt;h2&gt;A Note for You&lt;/h2&gt;
+            &lt;p&gt;
+                [Ask Gemini to write a heartfelt letter here. Mention specific memories, 
+                inside jokes, and why you appreciate her. This is the emotional core 
+                of the website.]
+            &lt;/p&gt;
+        &lt;/section&gt;
+
+        &lt;div style=&quot;margin-bottom: 100px;&quot;&gt;
+            &lt;button onclick=&quot;revealSurprise()&quot;&gt;Click for a Surprise&lt;/button&gt;
+            &lt;p id=&quot;hidden-message&quot;&gt;I got us tickets to [Event]! / Your gift is hiding in [Place]! ??&lt;/p&gt;
+        &lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;script&gt;
+        // JS SCRIPTS
+        
+        // Create floating hearts
+        function createHearts() {
+            const container = document.getElementById('hearts-container');
+            for(let i=0; i&lt;15; i++) {
+                const heart = document.createElement('div');
+                heart.innerHTML = '?';
+                heart.classList.add('heart');
+                heart.style.left = Math.random() * 100 + 'vw';
+                heart.style.animationDuration = Math.random() * 3 + 4 + 's';
+                heart.style.fontSize = Math.random() * 20 + 10 + 'px';
+                container.appendChild(heart);
+            }
+        }
+
+        // Surprise Button Logic
+        function revealSurprise() {
+            const msg = document.getElementById('hidden-message');
+            msg.style.display = 'block';
+            
+            // Simple Confetti burst simulation
+            for(let i=0; i&lt;50; i++) {
+                const confetti = document.createElement('div');
+                confetti.style.position = 'fixed';
+                confetti.style.left = '50%';
+                confetti.style.top = '50%';
+                confetti.style.width = '10px';
+                confetti.style.height = '10px';
+                confetti.style.backgroundColor = ['#ff0', '#f00', '#0f0', '#00f'][Math.floor(Math.random()*4)];
+                confetti.style.transition = 'all 1s ease-out';
+                document.body.appendChild(confetti);
+                
+                setTimeout(() =&gt; {
+                    confetti.style.transform = `translate(${Math.random()*400 - 200}px, ${Math.random()*400 - 200}px) rotate(${Math.random()*360}deg)`;
+                    confetti.style.opacity = 0;
+                }, 10);
+            }
+        }
+
+        window.onload = createHearts;
+    &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</pre>
+</body>
+</html>
